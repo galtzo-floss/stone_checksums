@@ -20,6 +20,25 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Added
 
+### Changed
+
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [1.0.12] - 2026-12-05
+
+- TAG: [v1.0.12][1.0.12t]
+- COVERAGE: 100.00% -- 140/140 lines in 8 files
+- BRANCH COVERAGE: 97.92% -- 47/48 branches in 8 files
+- 65.38% documented
+
+### Added
+
 - kettle-jem-template-20261025-001 - Duel performance regression guards: the
   Perf workflow compares each pull request, each push to main, and, on a
   schedule, the last release, and `rake duel` compares local changes, with
@@ -53,8 +72,6 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
   guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
@@ -64,8 +81,6 @@ Please file a bug if you notice a violation of semantic versioning.
 ### Fixed
 
 - kettle-jem-template-20261204-003 - Replaced safe navigation (`spec&.version`) in `gemfiles/modular/style_local.gemfile` with Ruby 2.0-compatible guard clauses so RuboCop-LTS no longer reports `Lint/Syntax` errors on projects targeting Ruby < 2.3.
-
-### Security
 
 ## [1.0.11] - 2026-11-15
 
@@ -361,7 +376,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Initial release
 
-[Unreleased]: https://github.com/galtzo-floss/stone_checksums/compare/v1.0.11...HEAD
+[Unreleased]: https://github.com/galtzo-floss/stone_checksums/compare/v1.0.12...HEAD
+[1.0.12]: https://github.com/galtzo-floss/stone_checksums/compare/v1.0.11...v1.0.12
+[1.0.12t]: https://github.com/galtzo-floss/stone_checksums/releases/tag/v1.0.12
 [1.0.11]: https://github.com/galtzo-floss/stone_checksums/compare/v1.0.10...v1.0.11
 [1.0.11t]: https://github.com/galtzo-floss/stone_checksums/releases/tag/v1.0.11
 [1.0.10]: https://github.com/galtzo-floss/stone_checksums/compare/v1.0.9...v1.0.10
