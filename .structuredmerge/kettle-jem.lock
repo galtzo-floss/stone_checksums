@@ -783,7 +783,7 @@ files:
   README.md:
     recipe: template_source_application_README_md
     action: write
-    dest_sha256: 4670bd53a01bdebf199153404cebe3f6886cfd956cfa2cf48567d5c545fd9eda
+    dest_sha256: 6a15f3eefad37f69f752a5e98394aae0e39ebf70265d0d6daec78d2af641e3ac
     input_fingerprint: 8332e49804a9afba58af83317dc211667fc50a3b2df785b8a5eb74629df68985
     template_sources:
     - README.md.example
