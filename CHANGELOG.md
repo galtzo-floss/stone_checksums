@@ -22,9 +22,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 20 project files since the last release:
-  - workflows (20)
-
 ### Deprecated
 
 ### Removed
@@ -32,6 +29,18 @@ Please file a bug if you notice a violation of semantic versioning.
 ### Fixed
 
 ### Security
+
+## [1.0.13] - 2026-12-05
+
+- TAG: [v1.0.13][1.0.13t]
+- COVERAGE: 100.00% -- 140/140 lines in 8 files
+- BRANCH COVERAGE: 97.92% -- 47/48 branches in 8 files
+- 65.38% documented
+
+### Changed
+
+- [kc] kettle-jem/template: updated 20 project files since the last release:
+  - workflows (20)
 
 ## [1.0.12] - 2026-12-05
 
@@ -379,7 +388,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Initial release
 
-[Unreleased]: https://github.com/galtzo-floss/stone_checksums/compare/v1.0.12...HEAD
+[Unreleased]: https://github.com/galtzo-floss/stone_checksums/compare/v1.0.13...HEAD
+[1.0.13]: https://github.com/galtzo-floss/stone_checksums/compare/v1.0.12...v1.0.13
+[1.0.13t]: https://github.com/galtzo-floss/stone_checksums/releases/tag/v1.0.13
 [1.0.12]: https://github.com/galtzo-floss/stone_checksums/compare/v1.0.11...v1.0.12
 [1.0.12t]: https://github.com/galtzo-floss/stone_checksums/releases/tag/v1.0.12
 [1.0.11]: https://github.com/galtzo-floss/stone_checksums/compare/v1.0.10...v1.0.11
